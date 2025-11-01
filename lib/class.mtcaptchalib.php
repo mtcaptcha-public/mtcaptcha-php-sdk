@@ -2,6 +2,8 @@
 class MTCaptchaLib {
     public static $connectTimeout = 15;
     public static $socketTimeout  = 15;
+    private string $private_key;
+    private string $public_key;
     public function __construct($private_key) {
         $this->private_key = $private_key;
     }
